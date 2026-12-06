@@ -138,7 +138,7 @@ Two themes ship with the config, picked per machine with `:Theme` (tab-completes
 
 | Theme | Look |
 |---|---|
-| `neon` (default) | [ayu-dark](https://github.com/Shatur/neovim-ayu) darkened a few steps, as in the screenshots below |
+| `neon` (default) | [ayu-dark](https://github.com/Shatur/neovim-ayu) darkened a few steps |
 | `cream` | [zenwritten](https://github.com/zenbones-theme/zenbones.nvim) on warm creams and layered greys with aluminium accents; orange keywords, purple literals, sage strings |
 
 ```vim
@@ -146,58 +146,30 @@ Two themes ship with the config, picked per machine with `:Theme` (tab-completes
 :Theme         " show the active theme
 ```
 
-| neon | cream |
-|---|---|
-| ![neon dashboard](images/themes/neon_dashboard.png) | ![cream dashboard](images/themes/cream_dashboard.png) |
-| ![neon editor](images/themes/neon_editor.png) | ![cream editor](images/themes/cream_editor.png) |
-| ![neon file picker](images/themes/neon_picker.png) | ![cream file picker](images/themes/cream_picker.png) |
-
 The choice is stored in `~/.local/state/nvim/theme`, outside the repo, so switching never shows up as a git
 change. `NVIM_THEME=cream nvim` overrides it for one session. Each theme is a module in `lua/themes/`
 (`colorscheme`, highlight overrides and statusline colours); add a file there and its name to
 `lua/themes/init.lua` to make another one.
 
-## 🖼️ What this setup looks like
+Both themes below show the dashboard, a Rust file with neo-tree on the right, and the `<leader>ff`
+file picker.
 
-Everything below is this config as-is: [ayu-dark](https://github.com/Shatur/neovim-ayu) darkened a few
-steps, an nvchad-style [heirline](https://github.com/rebelot/heirline.nvim) statusline, neo-tree on the
-right, and snacks for the dashboard and pickers.
+### neon
 
-### Dashboard
+ayu-dark, darkened a few steps.
 
-`nvim` with no arguments — ASCII banner, `n`/`f`/`q` shortcuts, startup time, and a random quote.
+![neon dashboard](images/themes/neon_dashboard.png)
 
-![Dashboard](images/dashboard.png)
+![neon editor](images/themes/neon_editor.png)
 
-### Editing
+![neon file picker](images/themes/neon_picker.png)
 
-Two Rust buffers side by side: winbar breadcrumbs (`impl Config` › `build`), a rust-analyzer hover, the
-codelens line above the struct, relative numbers, and the statusline listing the attached LSP and
-formatter.
+### cream
 
-![Editing a file](images/editor.png)
+zenwritten on warm creams and layered greys.
 
-### Fuzzy finding
+![cream dashboard](images/themes/cream_dashboard.png)
 
-`<leader>ff` with a `lua` query — matches on the left, live preview of the highlighted file on the right,
-filling 95% of the window.
+![cream editor](images/themes/cream_editor.png)
 
-![File picker](images/filepicker.png)
-
-The same picker with the window border and the neo-tree column visible along the edge:
-
-![File picker with border](images/filepicker_with_border.png)
-
-### Markdown rendering
-
-`render-markdown.nvim` on this very README — heading icons, bulleted lists, and full-style fenced code
-blocks.
-
-![Markdown rendering](images/markdown.png)
-
-### Symbol outline and TODOs
-
-Aerial on the right listing the symbols of a C++ file, with a `TODO` comment picked out by
-todo-comments.
-
-![Aerial outline and todo-comments](images/extras.jpg.png)
+![cream file picker](images/themes/cream_picker.png)
