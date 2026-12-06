@@ -132,6 +132,25 @@ sudo update-alternatives --config editor
 nvim
 ```
 
+## 🎨 Themes
+
+Two themes ship with the config, picked per machine with `:Theme` (tab-completes):
+
+| Theme | Look |
+|---|---|
+| `neon` (default) | [ayu-dark](https://github.com/Shatur/neovim-ayu) darkened a few steps, as in the screenshots below |
+| `cream` | [zenwritten](https://github.com/zenbones-theme/zenbones.nvim) on warm creams and layered greys with aluminium accents; orange keywords, purple literals, sage strings |
+
+```vim
+:Theme cream   " switch now, remembered for next time
+:Theme         " show the active theme
+```
+
+The choice is stored in `~/.local/state/nvim/theme`, outside the repo, so switching never shows up as a git
+change. `NVIM_THEME=cream nvim` overrides it for one session. Each theme is a module in `lua/themes/`
+(`colorscheme`, highlight overrides and statusline colours); add a file there and its name to
+`lua/themes/init.lua` to make another one.
+
 ## 🖼️ What this setup looks like
 
 Everything below is this config as-is: [ayu-dark](https://github.com/Shatur/neovim-ayu) darkened a few
