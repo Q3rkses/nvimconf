@@ -146,6 +146,12 @@ Two themes ship with the config, picked per machine with `:Theme` (tab-completes
 :Theme         " show the active theme
 ```
 
+| neon | cream |
+|---|---|
+| ![neon dashboard](images/themes/neon_dashboard.png) | ![cream dashboard](images/themes/cream_dashboard.png) |
+| ![neon editor](images/themes/neon_editor.png) | ![cream editor](images/themes/cream_editor.png) |
+| ![neon file picker](images/themes/neon_picker.png) | ![cream file picker](images/themes/cream_picker.png) |
+
 The choice is stored in `~/.local/state/nvim/theme`, outside the repo, so switching never shows up as a git
 change. `NVIM_THEME=cream nvim` overrides it for one session. Each theme is a module in `lua/themes/`
 (`colorscheme`, highlight overrides and statusline colours); add a file there and its name to

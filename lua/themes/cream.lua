@@ -26,10 +26,11 @@ M.highlights = {
   VertSplit = { fg = p.alu_dark, bg = p.bg },
   StatusLine = { bg = p.bg, fg = p.dim },
   StatusLineNC = { bg = p.bg, fg = p.muted },
-  SignColumn = { bg = p.bg },
-  FoldColumn = { bg = p.bg },
-  EndOfBuffer = { bg = p.bg, fg = p.bg },
-  LineNr = { fg = p.muted, bg = p.bg },
+  -- gutter groups carry no bg, so they take on the window they sit in (floats included)
+  SignColumn = { bg = "NONE" },
+  FoldColumn = { bg = "NONE", fg = p.alu_dark },
+  EndOfBuffer = { fg = p.bg },
+  LineNr = { fg = p.muted },
   CursorLineNr = { fg = p.bright, bg = p.bg_alt, bold = true },
   CursorLine = { bg = p.bg_alt },
   ColorColumn = { bg = p.bg_alt },
@@ -150,6 +151,20 @@ M.highlights = {
   String = { fg = p.sage, italic = true },
   Character = { fg = p.sage },
   ["@string"] = { link = "String" },
+
+  -- diffs and markdown headings: zenwritten's are dark blues, keep them warm
+  DiffAdd = { bg = "#232a1c" },
+  DiffChange = { bg = "#262019" },
+  DiffText = { bg = "#3b2f24", fg = p.bright },
+  DiffDelete = { bg = "#2c1a18", fg = p.red },
+  RenderMarkdownH1Bg = { bg = p.surface_hi, fg = p.bright },
+  RenderMarkdownH2Bg = { bg = p.surface, fg = p.bright },
+  RenderMarkdownH3Bg = { bg = p.raised, fg = p.bright },
+  RenderMarkdownH4Bg = { bg = p.raised },
+  RenderMarkdownH5Bg = { bg = p.raised },
+  RenderMarkdownH6Bg = { bg = p.raised },
+  RenderMarkdownCode = { bg = p.bg_alt },
+  Directory = { fg = p.sand },
 
   -- diagnostics and git keep their meaning
   DiagnosticError = { fg = p.red_light },
